@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T05:13:06+00:00",
-  "ticket": "MOD-1",
+  "updated_at": "2026-12-31T05:38:10+00:00",
+  "ticket": "MOD-2",
   "models": [
     {
       "id": "openai/gpt-6.3-astra",
@@ -23,10 +23,10 @@
       "tools": true,
       "reasoning": true,
       "source_url": "https://developers.openai.com/api/docs/models",
-      "watcher_run_id": "mod-1-openai",
-      "checker_run_id": "mod-1-checker",
-      "publisher_run_id": "mod-1-publisher",
-      "ticket": "MOD-1"
+      "watcher_run_id": "mod-2-openai",
+      "checker_run_id": "mod-2-checker",
+      "publisher_run_id": "mod-2-publisher",
+      "ticket": "MOD-2"
     },
     {
       "id": "openai/gpt-6.2-sol",
@@ -49,10 +49,10 @@
       "tools": true,
       "reasoning": true,
       "source_url": "https://developers.openai.com/api/docs/models",
-      "watcher_run_id": "mod-1-openai",
-      "checker_run_id": "mod-1-checker",
-      "publisher_run_id": "mod-1-publisher",
-      "ticket": "MOD-1"
+      "watcher_run_id": "mod-2-openai",
+      "checker_run_id": "mod-2-checker",
+      "publisher_run_id": "mod-2-publisher",
+      "ticket": "MOD-2"
     },
     {
       "id": "openai/gpt-6.1-terra",
@@ -72,10 +72,10 @@
       "tools": true,
       "reasoning": true,
       "source_url": "https://developers.openai.com/api/docs/models",
-      "watcher_run_id": "mod-1-openai",
-      "checker_run_id": "mod-1-checker",
-      "publisher_run_id": "mod-1-publisher",
-      "ticket": "MOD-1"
+      "watcher_run_id": "mod-2-openai",
+      "checker_run_id": "mod-2-checker",
+      "publisher_run_id": "mod-2-publisher",
+      "ticket": "MOD-2"
     },
     {
       "id": "openai/gpt-6-luna",
@@ -98,10 +98,10 @@
       "tools": true,
       "reasoning": true,
       "source_url": "https://developers.openai.com/api/docs/models",
-      "watcher_run_id": "mod-1-openai",
-      "checker_run_id": "mod-1-checker",
-      "publisher_run_id": "mod-1-publisher",
-      "ticket": "MOD-1"
+      "watcher_run_id": "mod-2-openai",
+      "checker_run_id": "mod-2-checker",
+      "publisher_run_id": "mod-2-publisher",
+      "ticket": "MOD-2"
     },
     {
       "id": "anthropic/claude-fable-5-2",
@@ -121,10 +121,10 @@
       "tools": null,
       "reasoning": null,
       "source_url": "https://docs.anthropic.com/en/docs/about-claude/models",
-      "watcher_run_id": "mod-1-anthropic",
-      "checker_run_id": "mod-1-checker",
-      "publisher_run_id": "mod-1-publisher",
-      "ticket": "MOD-1"
+      "watcher_run_id": "mod-2-anthropic",
+      "checker_run_id": "mod-2-checker",
+      "publisher_run_id": "mod-2-publisher",
+      "ticket": "MOD-2"
     },
     {
       "id": "anthropic/claude-opus-5-6",
@@ -144,10 +144,10 @@
       "tools": null,
       "reasoning": null,
       "source_url": "https://docs.anthropic.com/en/docs/about-claude/models",
-      "watcher_run_id": "mod-1-anthropic",
-      "checker_run_id": "mod-1-checker",
-      "publisher_run_id": "mod-1-publisher",
-      "ticket": "MOD-1"
+      "watcher_run_id": "mod-2-anthropic",
+      "checker_run_id": "mod-2-checker",
+      "publisher_run_id": "mod-2-publisher",
+      "ticket": "MOD-2"
     },
     {
       "id": "anthropic/claude-sonnet-5-6",
@@ -167,10 +167,10 @@
       "tools": null,
       "reasoning": null,
       "source_url": "https://docs.anthropic.com/en/docs/about-claude/models",
-      "watcher_run_id": "mod-1-anthropic",
-      "checker_run_id": "mod-1-checker",
-      "publisher_run_id": "mod-1-publisher",
-      "ticket": "MOD-1"
+      "watcher_run_id": "mod-2-anthropic",
+      "checker_run_id": "mod-2-checker",
+      "publisher_run_id": "mod-2-publisher",
+      "ticket": "MOD-2"
     },
     {
       "id": "anthropic/claude-haiku-5-5",
@@ -190,10 +190,10 @@
       "tools": null,
       "reasoning": null,
       "source_url": "https://docs.anthropic.com/en/docs/about-claude/models",
-      "watcher_run_id": "mod-1-anthropic",
-      "checker_run_id": "mod-1-checker",
-      "publisher_run_id": "mod-1-publisher",
-      "ticket": "MOD-1"
+      "watcher_run_id": "mod-2-anthropic",
+      "checker_run_id": "mod-2-checker",
+      "publisher_run_id": "mod-2-publisher",
+      "ticket": "MOD-2"
     },
     {
       "id": "google/gemini-4-carbon",
@@ -216,10 +216,10 @@
       "tools": true,
       "reasoning": true,
       "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
-      "watcher_run_id": "mod-1-google",
-      "checker_run_id": "mod-1-checker",
-      "publisher_run_id": "mod-1-publisher",
-      "ticket": "MOD-1"
+      "watcher_run_id": "mod-2-google",
+      "checker_run_id": "mod-2-checker",
+      "publisher_run_id": "mod-2-publisher",
+      "ticket": "MOD-2"
     },
     {
       "id": "google/gemini-4-neon",
@@ -242,10 +242,10 @@
       "tools": true,
       "reasoning": null,
       "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
-      "watcher_run_id": "mod-1-google",
-      "checker_run_id": "mod-1-checker",
-      "publisher_run_id": "mod-1-publisher",
-      "ticket": "MOD-1"
+      "watcher_run_id": "mod-2-google",
+      "checker_run_id": "mod-2-checker",
+      "publisher_run_id": "mod-2-publisher",
+      "ticket": "MOD-2"
     },
     {
       "id": "google/gemini-helium",
@@ -268,10 +268,10 @@
       "tools": true,
       "reasoning": null,
       "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
-      "watcher_run_id": "mod-1-google",
-      "checker_run_id": "mod-1-checker",
-      "publisher_run_id": "mod-1-publisher",
-      "ticket": "MOD-1"
+      "watcher_run_id": "mod-2-google",
+      "checker_run_id": "mod-2-checker",
+      "publisher_run_id": "mod-2-publisher",
+      "ticket": "MOD-2"
     },
     {
       "id": "xai/grok-4.7",
@@ -294,10 +294,10 @@
       "tools": true,
       "reasoning": true,
       "source_url": "https://docs.x.ai/docs/models",
-      "watcher_run_id": "mod-1-xai",
-      "checker_run_id": "mod-1-checker",
-      "publisher_run_id": "mod-1-publisher",
-      "ticket": "MOD-1"
+      "watcher_run_id": "mod-2-xai",
+      "checker_run_id": "mod-2-checker",
+      "publisher_run_id": "mod-2-publisher",
+      "ticket": "MOD-2"
     }
   ]
 }

@@ -48,7 +48,7 @@ def run_all(log_path=None, catalog_path=None):
         "checker": {"ok": checked["ok"], "run_id": checked["run_id"], "rejected": checked["rejected"]},
         "publisher": published,
     }
-    summary_path = ROOT / ".data" / "last-run.json"
+    summary_path = Path(log_path).parent / "last-run.json"
     summary_path.parent.mkdir(parents=True, exist_ok=True)
     summary_path.write_text(json.dumps(summary, indent=2) + "\n")
     return summary
