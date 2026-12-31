@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Model Board — pick a model for the job</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="/">Model Board</a>
+    <nav>
+      <a href="#jobs">Start with the job</a>
+      <a href="#models">All models</a>
+      <a href="#compare">Compare</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">A shortlist, not a dump of specs</p>
+      <h1>Which model should you use?</h1>
+      <p class="lede">Pick the job first. Then compare the few models that actually fit, with price, context, and what each one is for.</p>
+      <p id="updated" class="muted">Loading the catalog…</p>
+    </section>
+
+    <section id="jobs">
+      <div class="section-head">
+        <h2>Start with the job</h2>
+        <p>These are the usual decisions. Each one points to models whose official pages match that work.</p>
+      </div>
+      <div id="job-grid" class="jobs"></div>
+      <div id="job-pick" class="job-pick" hidden></div>
+    </section>
+
+    <section id="models">
+      <div class="section-head">
+        <h2>All current models</h2>
+        <p>Filter by company or by role. Open a card when you want the source and the tradeoff.</p>
+      </div>
+      <div id="filters" class="filters"></div>
+      <div id="model-grid" class="cards"></div>
+    </section>
+
+    <section id="compare">
+      <div class="section-head">
+        <h2>Compare side by side</h2>
+        <p>Choose up to four models. The table keeps the differences in one place.</p>
+      </div>
+      <div id="compare-table"></div>
+    </section>
+  </main>
+
+  <aside id="tray" class="tray" hidden>
+    <div>
+      <b id="tray-count">0 selected</b>
+      <span class="muted">Compare up to 4</span>
+    </div>
+    <a href="#compare">Open compare</a>
+  </aside>
+</body>
+</html>

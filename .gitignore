@@ -1,0 +1,9 @@
+.data/
+__pycache__/
+*.pyc
+.infra/
+infra/.terraform/
+infra/.terraform.lock.hcl
+infra/terraform.tfstate
+infra/terraform.tfstate.backup
+infra/.build/
